@@ -12,7 +12,9 @@ description: Meisam Mohammady, Assistant Professor of Computer Science at Iowa S
       <h1 id="home-title">Meisam Mohammady</h1>
       <p class="hero-role">Assistant Professor of Computer Science, Iowa State University</p>
     </div>
-    <img class="hero-portrait" src="/assets/images/meisam-mohammady.webp" alt="Meisam Mohammady" width="1086" height="1448" fetchpriority="high">
+    <figure class="hero-portrait">
+      <img src="/assets/images/meisam-mohammady.webp" alt="Meisam Mohammady" width="1086" height="1448" fetchpriority="high">
+    </figure>
     <div class="hero-bio">
       <p class="hero-summary">I develop methods for private machine learning and study how AI systems behave.</p>
       <p class="hero-previous">Previously a Research Scientist at CSIRO Data61.</p>

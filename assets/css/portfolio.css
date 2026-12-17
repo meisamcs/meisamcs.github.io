@@ -69,7 +69,7 @@ body[data-section="home"] .site-nav nav a, body[data-section="home"] .nav-cv { f
 .home-hero { background: var(--surface); border-bottom: 1px solid var(--line); }
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(10rem, 17vw, 12rem);
+  grid-template-columns: minmax(0, 1fr) clamp(11rem, 19vw, 14rem);
   grid-template-rows: auto 1fr;
   align-items: start;
   gap: .6rem clamp(1.25rem, 5vw, 4rem);
@@ -85,10 +85,17 @@ body[data-section="home"] .site-nav nav a, body[data-section="home"] .nav-cv { f
   grid-column: 2;
   grid-row: 1 / 3;
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+.hero-portrait img {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   object-position: center top;
-  border: 1px solid var(--line);
+  transform: scale(1.16);
+  transform-origin: 40% top;
 }
 .hero-venues { display: flex; flex-wrap: wrap; gap: .22rem .9rem; margin-top: .62rem; }
 .hero-venues a { color: var(--quiet); font-size: .875rem; font-weight: 700; }
@@ -333,7 +340,7 @@ body[data-section="home"] .site-nav nav a, body[data-section="home"] .nav-cv { f
   .site-nav nav { order: 2; flex: 1 0 100%; justify-content: flex-start; gap: .35rem .5rem; }
   .site-nav nav a { font-size: .875rem; }
   .hero-grid {
-    grid-template-columns: minmax(0, 1fr) clamp(5.35rem, 26vw, 8rem);
+    grid-template-columns: minmax(0, 1fr) clamp(6rem, 29vw, 9rem);
     grid-template-rows: auto auto;
     gap: .7rem .8rem;
   }
