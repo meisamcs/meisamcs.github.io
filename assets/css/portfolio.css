@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "Site Avenir Bold";
+  src: local("Avenir Bold"), local("Avenir-Bold"), local("Avenir Heavy"), local("Avenir-Heavy"), local("Avenir Next Bold"), local("AvenirNext-Bold");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light;
   --page: #fcfaf7;
@@ -9,8 +17,8 @@
   --accent-hover: #5d2d1f;
   --line: #e4d9cf;
   --control-border: #958273;
-  --body: Arial, "Helvetica Neue", sans-serif;
-  --display: Georgia, "Times New Roman", serif;
+  --body: "Site Avenir Bold", Avenir, "Avenir Next", Arial, sans-serif;
+  --display: var(--body);
   --max: 69rem;
 }
 
@@ -21,6 +29,7 @@ body {
   background: var(--page);
   color: var(--ink);
   font-family: var(--body);
+  font-weight: 700;
   line-height: 1.6;
 }
 main { display: block; }
@@ -60,7 +69,7 @@ body[data-section="home"] .site-nav nav a, body[data-section="home"] .nav-cv { f
 .home-hero { background: var(--surface); border-bottom: 1px solid var(--line); }
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(9.4rem, 16vw, 10.9rem);
+  grid-template-columns: minmax(0, 1fr) clamp(10rem, 17vw, 12rem);
   grid-template-rows: auto 1fr;
   align-items: start;
   gap: .6rem clamp(1.25rem, 5vw, 4rem);
@@ -324,7 +333,7 @@ body[data-section="home"] .site-nav nav a, body[data-section="home"] .nav-cv { f
   .site-nav nav { order: 2; flex: 1 0 100%; justify-content: flex-start; gap: .35rem .5rem; }
   .site-nav nav a { font-size: .875rem; }
   .hero-grid {
-    grid-template-columns: minmax(0, 1fr) clamp(5rem, 24vw, 7.25rem);
+    grid-template-columns: minmax(0, 1fr) clamp(5.35rem, 26vw, 8rem);
     grid-template-rows: auto auto;
     gap: .7rem .8rem;
   }
