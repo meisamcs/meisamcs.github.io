@@ -15,27 +15,23 @@
   <meta property="og:image:width" content="1086">
   <meta property="og:image:height" content="1448">
   <meta property="og:image:alt" content="Meisam Mohammady">
-  <link rel="stylesheet" href="/assets/css/portfolio.css?v=20261217-home-updates">
+  <link rel="stylesheet" href="/assets/css/portfolio.css?v=20261217-heading-nav">
   <script src="/assets/js/portfolio.js?v=20261216" defer></script>
 </head>
 <body data-section="{{ page.section | default: 'home' | escape }}">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="site-nav wrap">
-      {% if page.section == 'home' %}
-        <a class="brand" href="/" aria-current="page">Home</a>
-      {% else %}
-        <a class="brand" href="/">Meisam Mohammady</a>
-      {% endif %}
-      <nav aria-label="Main navigation">
-        <a data-nav="research" {% if page.section == 'research' %}aria-current="true" {% endif %}href="/research/">Research</a>
-        <a data-nav="publications" {% if page.section == 'publications' %}aria-current="page" {% endif %}href="/publications/">Publications</a>
-        <a data-nav="teaching" {% if page.section == 'teaching' %}aria-current="true" {% endif %}href="/teaching/">Teaching</a>
-        <a data-nav="group" {% if page.section == 'group' %}aria-current="page" {% endif %}href="/group/">Group</a>
-        <a data-nav="readings" {% if page.section == 'readings' %}aria-current="true" {% endif %}href="/blog/">Readings</a>
-      </nav>
+    <nav class="site-nav wrap" aria-label="Main navigation">
+      {% unless page.url == '/' %}
+        <a href="/">Home</a>
+      {% endunless %}
+      <a data-nav="research" {% if page.section == 'research' %}aria-current="true" {% endif %}href="/research/">Research</a>
+      <a data-nav="publications" {% if page.section == 'publications' %}aria-current="page" {% endif %}href="/publications/">Publications</a>
+      <a data-nav="teaching" {% if page.section == 'teaching' %}aria-current="true" {% endif %}href="/teaching/">Teaching</a>
+      <a data-nav="group" {% if page.section == 'group' %}aria-current="page" {% endif %}href="/group/">Group</a>
+      <a data-nav="readings" {% if page.section == 'readings' %}aria-current="true" {% endif %}href="/blog/">Readings</a>
       <a class="nav-cv" href="/assets/cv/Meisam_Mohammady_CV_2025-10-05.pdf">CV <span class="sr-only">(PDF)</span></a>
-    </div>
+    </nav>
   </header>
 
   <main id="main" tabindex="-1">
@@ -45,7 +41,9 @@
   <footer class="portfolio-footer">
     <div class="wrap footer-inner">
       <div>
-        <a class="footer-name" href="/">Meisam Mohammady</a>
+        {% unless page.url == '/' %}
+          <a class="footer-name" href="/">Meisam Mohammady</a>
+        {% endunless %}
         <p>Department of Computer Science, Iowa State University</p>
         <p>232 Atanasoff Hall, Ames, Iowa</p>
       </div>

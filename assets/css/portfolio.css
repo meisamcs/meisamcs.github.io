@@ -6,6 +6,19 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Site Avenir Bold";
+  src: local("Avenir Bold Oblique"),
+       local("Avenir-BoldOblique"),
+       local("Avenir Heavy Oblique"),
+       local("Avenir-HeavyOblique"),
+       local("Avenir Next Bold Italic"),
+       local("AvenirNext-BoldItalic");
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light;
   --page: #fcfaf7;
@@ -43,7 +56,11 @@ button { cursor: pointer; }
 p { margin: 0 0 1rem; }
 p:last-child { margin-bottom: 0; }
 h1, h2, h3 { margin: 0; line-height: 1.2; }
-h1, h2 { font-family: var(--display); font-weight: 700; }
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--display);
+  font-style: italic;
+  font-weight: 700;
+}
 h1 { font-size: clamp(2.2rem, 4.6vw, 3.5rem); }
 h2 { font-size: clamp(1.65rem, 2.6vw, 2.15rem); }
 h3 { font-size: 1.17rem; }
@@ -57,14 +74,19 @@ code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size
 .skip-link { position: absolute; top: .75rem; left: .75rem; z-index: 4; transform: translateY(-200%); padding: .5rem .8rem; color: var(--accent); background: var(--surface); }
 .skip-link:focus { transform: translateY(0); }
 .site-header { position: sticky; top: 0; z-index: 3; border-bottom: 1px solid var(--line); background: var(--page); }
-.site-nav { min-height: 3.8rem; display: flex; align-items: center; justify-content: space-between; gap: 1.4rem; }
-.site-nav nav { display: flex; align-items: center; justify-content: flex-end; flex: 1; flex-wrap: wrap; gap: .6rem 1.25rem; }
+.site-nav {
+  min-height: 3.8rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: center;
+  gap: .3rem 1.25rem;
+  padding-block: .35rem;
+}
 .site-nav a { color: var(--ink); text-decoration: none; font-size: .94rem; }
 .site-nav a:hover, .site-nav [aria-current] { color: var(--accent); text-decoration: underline; }
-.site-nav .brand { font-family: var(--display); font-size: 1.06rem; font-weight: 700; }
-.site-nav .nav-cv { color: var(--accent); text-decoration: underline; }
+.site-nav .nav-cv { margin-inline-start: auto; color: var(--accent); text-decoration: underline; }
 body[data-section="home"] .site-nav { min-height: 2.9rem; }
-body[data-section="home"] .site-nav nav a, body[data-section="home"] .nav-cv { font-weight: 700; }
 
 .home-hero { background: var(--surface); border-bottom: 1px solid var(--line); }
 .hero-grid {
@@ -342,8 +364,7 @@ body[data-section="home"] .site-nav nav a, body[data-section="home"] .nav-cv { f
 
 @media (max-width: 57rem) {
   .thread-grid, .three-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .site-nav { gap: .6rem; }
-  .site-nav nav { gap: .35rem .65rem; }
+  .site-nav { gap: .35rem .8rem; }
   .flow > span { padding-inline: .35rem; }
 }
 
@@ -362,12 +383,9 @@ body[data-section="home"] .site-nav nav a, body[data-section="home"] .nav-cv { f
 @media (max-width: 42rem) {
   html { scroll-padding-top: 1rem; }
   .site-header { position: static; }
-  .site-nav { min-height: auto; position: relative; flex-wrap: wrap; justify-content: space-between; padding-block: .55rem; }
-  body[data-section="home"] .site-nav { padding-block: .4rem; row-gap: .3rem; }
-  .site-nav .brand { order: 0; }
-  .site-nav .nav-cv { order: 1; }
-  .site-nav nav { order: 2; flex: 1 0 100%; justify-content: flex-start; gap: .35rem .5rem; }
-  .site-nav nav a { font-size: .875rem; }
+  .site-nav, body[data-section="home"] .site-nav { min-height: 0; padding-block: .45rem; }
+  .site-nav a { font-size: .875rem; }
+  .site-nav .nav-cv { margin-inline-start: 0; }
   .hero-grid {
     grid-template-columns: minmax(0, 1fr) clamp(6rem, 29vw, 9rem);
     grid-template-rows: auto auto auto;
@@ -391,11 +409,6 @@ body[data-section="home"] .site-nav nav a, body[data-section="home"] .nav-cv { f
   .flow { flex-direction: column; gap: .24rem; }
   .flow > span { flex: 0 0 auto; }
   .flow > b { transform: rotate(90deg); line-height: 1; }
-  body[data-section="home"] .site-nav nav {
-    display: grid;
-    grid-template-columns: repeat(3, max-content);
-    gap: .3rem .9rem;
-  }
 }
 
 @media (min-width: 21rem) and (max-width: 32rem) {
