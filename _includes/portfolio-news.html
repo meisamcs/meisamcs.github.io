@@ -4,7 +4,9 @@
       <time datetime="{{ item.date | escape }}">{{ item.label | escape }}</time>
       <div>
         <a class="item-title" href="{{ item.url | escape }}">{{ item.title | escape }}</a>
-        <p>{{ item.summary | escape }}</p>
+        {% if include.compact == nil %}
+          <p>{{ item.summary | escape }}</p>
+        {% endif %}
       </div>
     </li>
   {% endfor %}
