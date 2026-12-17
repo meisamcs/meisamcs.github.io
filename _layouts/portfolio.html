@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <meta name="theme-color" content="#153832">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/meisam.png' | absolute_url }}">
+  <link rel="stylesheet" href="/assets/css/portfolio.css?v=20261216">
+  <script src="/assets/js/portfolio.js?v=20261216" defer></script>
+</head>
+<body data-section="{{ page.section | default: 'home' | escape }}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-nav wrap">
+      <a class="brand" href="/">Meisam Mohammady</a>
+      <nav aria-label="Main navigation">
+        <a data-nav="research" {% if page.section == 'research' %}aria-current="true" {% endif %}href="/research/">Research</a>
+        <a data-nav="publications" {% if page.section == 'publications' %}aria-current="page" {% endif %}href="/publications/">Publications</a>
+        <a data-nav="teaching" {% if page.section == 'teaching' %}aria-current="true" {% endif %}href="/teaching/">Teaching</a>
+        <a data-nav="group" {% if page.section == 'group' %}aria-current="page" {% endif %}href="/group/">Group</a>
+        <a data-nav="readings" {% if page.section == 'readings' %}aria-current="true" {% endif %}href="/blog/">Readings</a>
+      </nav>
+      <a class="nav-cv" href="/assets/cv/Meisam_Mohammady_CV_2025-10-05.pdf">CV <span class="sr-only">(PDF)</span></a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    {{ content }}
+  </main>
+
+  <footer class="portfolio-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <a class="footer-name" href="/">Meisam Mohammady</a>
+        <p>Department of Computer Science, Iowa State University</p>
+        <p>232 Atanasoff Hall, Ames, Iowa</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:meisam@iastate.edu">Email</a>
+        <a href="https://www.cs.iastate.edu/people/meisam-mohammady">Iowa State profile</a>
+        <a href="https://github.com/meisamcs">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

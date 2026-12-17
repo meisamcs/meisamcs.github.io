@@ -1,0 +1,193 @@
+# One entry per work. Link its preprint or artifact on the same record when available.
+- year: 2026
+  kind: paper
+  title: "What the Eyes See, the LLMs Miss: Exploiting Human Perception for Adversarial Text Attacks"
+  authors: Qin Yang, Lu Malloy, Joshua Lee, Xiaohan Chang, Meisam Mohammady, Doowon Kim, Yuan Hong
+  venue: USENIX Security Symposium
+  url: https://www.usenix.org/conference/usenixsecurity26/presentation/yang-qin
+- year: 2026
+  kind: paper
+  title: "Lap2: Revisiting Laplace DP-SGD for High Dimensions via Majorization Theory"
+  authors: Meisam Mohammady, Qin Yang, Nicholas Stout, Ayesha Samreen, Han Wang, Christopher J. Quinn, Yuan Hong
+  venue: IEEE Computer Security Foundations Symposium
+  url: https://arxiv.org/abs/2602.23516
+  label: Preprint
+- year: 2026
+  kind: preprint
+  title: A Nonlinear Deficiency Identity for the Riemann Zeta Function with Optimal Approximation Rates
+  authors: Meisam Mohammady
+  venue: 'arXiv:2604.16530'
+  url: https://arxiv.org/abs/2604.16530
+  label: Preprint
+- year: 2026
+  kind: application
+  title: Protecting an Input Dataset Against Linking with Further Datasets
+  venue: U.S. published patent application 2026/0057093 A1
+  url: https://patents.google.com/patent/US20260057093A1/en
+  label: Patent record
+- year: 2025
+  kind: paper
+  title: "PLRV-O: Advancing Differentially Private Deep Learning via Privacy Loss Random Variable Optimization"
+  authors: Qin Yang, Nicholas Stout, Meisam Mohammady, Han Wang, Ayesha Samreen, Christopher J. Quinn, Yan Yan, Ashish Kundu, Yuan Hong
+  venue: ACM Conference on Computer and Communications Security
+  url: https://arxiv.org/abs/2509.06264
+  code: https://github.com/datasec-lab/plrvo
+- year: 2025
+  kind: paper
+  title: "FedSIG: Privacy-Preserving Federated Recommendation via Synthetic Interaction Generation"
+  authors: Thirasara Ariyarathna, Salil S. Kanhere, Meisam Mohammady, Hye-Young Helen Paik
+  venue: International Symposium on Research in Attacks, Intrusions and Defenses
+  url: https://dblp.uni-trier.de/db/conf/raid/raid2025.html
+  label: Proceedings
+- year: 2025
+  kind: paper
+  title: "Towards Usability of Data with Privacy: A Unified Framework for Privacy-Preserving Data Sharing with High Utility"
+  authors: M. A. P. Chamikara, Seung Ick Jang, Ian Oppermann, Dongxi Liu, Musotto Roberto, Sushmita Ruj, Arindam Pal, Meisam Mohammady, Seyit Camtepe, Sylvia Young, Chris Dorrian, Nasir David
+  venue: ACM Asia Conference on Computer and Communications Security
+  url: https://dblp.uni-trier.de/rec/conf/asiaccs/ChamikaraJOLRR025.html
+  label: Record
+- year: 2025
+  kind: paper
+  title: "Harmonizing Differential Privacy Mechanisms for Federated Learning: Boosting Accuracy and Convergence"
+  authors: Shuya Feng, Meisam Mohammady, Hanbin Hong, Shenao Yan, Ashish Kundu, Binghui Wang, Yuan Hong
+  venue: ACM Conference on Data and Application Security and Privacy
+  url: https://yhongcs.github.io/codaspy25-udp-fl.pdf
+- year: 2025
+  kind: paper
+  title: "UD-LDP: A Technique for Optimally Catalyzing User Driven Local Differential Privacy"
+  authors: Gnanakumar Thedchanamoorthy, Michael Bewong, Meisam Mohammady, Tanveer A. Zia, Md Zahidul Islam
+  venue: Future Generation Computer Systems
+- year: 2025
+  kind: patent
+  title: Utility Optimized Differential Privacy System
+  venue: U.S. patent 12,321,478
+  url: https://patents.google.com/patent/US12321478B2/en
+  label: Patent record
+- year: 2025
+  kind: patent
+  title: "DPOD: Differentially Private Outsourcing of Anomaly Detection"
+  venue: U.S. patent 12,399,985
+  url: https://patents.google.com/patent/US12399985B2/en
+  label: Patent record
+- year: 2024
+  kind: paper
+  title: "DPI: Ensuring Strict Differential Privacy for Infinite Data Streaming"
+  authors: Shuya Feng and Meisam Mohammady (equal contribution), Han Wang, Xiaochen Li, Zhan Qin, Yuan Hong
+  venue: IEEE Symposium on Security and Privacy
+  url: https://doi.org/10.1109/SP54263.2024.00124
+- year: 2024
+  kind: paper
+  title: "DeepSneak: User GPS Trajectory Reconstruction from Federated Route Recommendation Models"
+  authors: Thirasara Ariyarathna, Meisam Mohammady, Hye-Young Helen Paik, Salil S. Kanhere
+  venue: ACM Transactions on Intelligent Systems and Technology (online publication)
+- year: 2024
+  kind: paper
+  title: "VLIA: Navigating Shadows with Proximity for Highly Accurate Visited Location Inference Attack against Federated Recommendation Models"
+  authors: Thirasara Ariyarathna, Meisam Mohammady, Hye-Young Helen Paik, Salil S. Kanhere
+  venue: ACM Asia Conference on Computer and Communications Security
+- year: 2024
+  kind: paper
+  title: Mitigating Distributed Backdoor Attack in Federated Learning Through Mode Connectivity
+  authors: Kane Walter, Meisam Mohammady, Surya Nepal, Salil S. Kanhere
+  venue: ACM Asia Conference on Computer and Communications Security
+- year: 2024
+  kind: paper
+  title: "FUD-LDP: Fully User Driven Local Differential Privacy"
+  authors: Gnanakumar Thedchanamoorthy, Michael Bewong, Meisam Mohammady, Tanveer A. Zia, Md Zahidul Islam
+  venue: International Conference on Web Information Systems Engineering
+- year: 2024
+  kind: paper
+  title: Optimization of UD-LDP with Statistical Prior Knowledge
+  authors: Gnanakumar Thedchanamoorthy, Michael Bewong, Meisam Mohammady, Tanveer A. Zia, Md Zahidul Islam
+  venue: IEEE International Conference on Pervasive Computing and Communications
+- year: 2023
+  kind: paper
+  title: Optimally Mitigating Backdoor Attacks in Federated Learning
+  authors: Kane Walter, Meisam Mohammady, Surya Nepal, Salil S. Kanhere
+  venue: IEEE Transactions on Dependable and Secure Computing (online publication)
+- year: 2023
+  kind: paper
+  title: Efficient Privacy-Preserved Processing of Multimodal Data for Vehicular Traffic Analysis
+  authors: Meisam Mohammady, Reza Arablouei
+  venue: Symposium on Vehicles Security and Privacy
+- year: 2023
+  kind: preprint
+  title: "OptimShare: A Unified Framework for Privacy Preserving Data Sharing Towards the Practical Utility of Data with Privacy"
+  authors: M. A. P. Chamikara, Seung Ick Jang, Ian Oppermann, Dongxi Liu, Musotto Roberto, Sushmita Ruj, Arindam Pal, Meisam Mohammady, et al.
+  venue: 'arXiv:2306.03379'
+  url: https://arxiv.org/abs/2306.03379
+  label: Preprint
+- year: 2022
+  kind: preprint
+  title: "DPOAD: Differentially Private Outsourcing of Anomaly Detection Through Iterative Sensitivity Learning"
+  authors: Meisam Mohammady, Han Wang, Lingyu Wang, Mengyuan Zhang, Yosr Jarraya, Suryadipta Majumdar, et al.
+  venue: 'arXiv:2206.13046'
+  url: https://arxiv.org/abs/2206.13046
+  label: Preprint
+- year: 2022
+  kind: patent
+  title: Partition-Based Prefix Preserving Anonymization Approach for Network Traces Containing IP Addresses
+  venue: U.S. patent 11,316,831
+  url: https://patents.google.com/patent/US11316831B2/en
+  label: Patent record
+- year: 2021
+  kind: paper
+  title: A Generalized Framework for Preserving Both Privacy and Utility in Data Outsourcing
+  authors: Shangyu Xie, Meisam Mohammady, Han Wang, Lingyu Wang, Jaideep Vaidya, Yuan Hong
+  venue: IEEE Transactions on Knowledge and Data Engineering (online publication)
+- year: 2021
+  kind: paper
+  title: A Multi-view Approach to Preserve Both Privacy and Utility in Network Trace Anonymization
+  authors: Meisam Mohammady, Momen Oqaily, Lingyu Wang, Yuan Hong, Habib Louafi, Makan Pourzandi, Mourad Debbabi
+  venue: ACM Transactions on Privacy and Security
+- year: 2020
+  kind: paper
+  title: "R²DP: A Universal and Automated Approach to Optimizing the Randomization Mechanisms of Differential Privacy for Utility Metrics with No Known Optimal Distributions"
+  authors: Meisam Mohammady, Shangyu Xie, Yuan Hong, Mengyuan Zhang, Lingyu Wang, Makan Pourzandi, Mourad Debbabi
+  venue: ACM Conference on Computer and Communications Security
+  url: https://doi.org/10.1145/3372297.3417259
+- year: 2020
+  kind: thesis
+  title: Novel Approaches to Preserving Utility in Privacy Enhancing Technologies
+  authors: Meisam Mohammady
+  venue: PhD dissertation, Concordia University
+- year: 2019
+  kind: paper
+  title: "VTDP: Privately Sanitizing Fine-grained Vehicle Trajectory Data with Boosted Utility"
+  authors: Bingyu Liu, Shangyu Xie, Han Wang, Yuan Hong, Xuegang Ban, Meisam Mohammady
+  venue: IEEE Transactions on Dependable and Secure Computing (online publication)
+- year: 2019
+  kind: paper
+  title: "SegGuard: Segmentation-Based Anonymization of Network Data in Clouds for Privacy-Preserving Security Auditing"
+  authors: Momen Oqaily, Yosr Jarraya, Meisam Mohammady, Suryadipta Majumdar, Lingyu Wang, Makan Pourzandi, Mourad Debbabi
+  venue: IEEE Transactions on Dependable and Secure Computing (online publication)
+- year: 2019
+  kind: paper
+  title: Multi-Level Proactive Security Auditing for Clouds
+  authors: Suryadipta Majumdar, Azadeh Tabiban, Meisam Mohammady, Alaa Oqaily, Yosr Jarraya, Lingyu Wang, Mourad Debbabi
+  venue: IEEE International Conference on Dependable and Secure Computing
+- year: 2019
+  kind: paper
+  title: "Proactivizer: Transforming Existing Verification Tools into Efficient Solutions for Runtime Security Enforcement"
+  authors: Suryadipta Majumdar, Azadeh Tabiban, Meisam Mohammady, Alaa Oqaily, Yosr Jarraya, Lingyu Wang, Mourad Debbabi
+  venue: European Symposium on Research in Computer Security
+- year: 2018
+  kind: paper
+  title: Preserving Both Privacy and Utility in Network Trace Anonymization
+  authors: Meisam Mohammady, Lingyu Wang, Yuan Hong, Habib Louafi, Makan Pourzandi, Mourad Debbabi
+  venue: ACM Conference on Computer and Communications Security
+- year: 2017
+  kind: paper
+  title: Differentially Private MIMO Filtering for Event Streams
+  authors: Jerome Le Ny, Meisam Mohammady
+  venue: IEEE Transactions on Automatic Control (online publication)
+- year: 2015
+  kind: thesis
+  title: Differentially Private Event Stream Filtering with an Application to Traffic Estimation
+  authors: Meisam Mohammady
+  venue: Master’s thesis, Polytechnique Montréal
+- year: 2014
+  kind: paper
+  title: Differentially Private MIMO Filtering for Event Streams and Spatio-Temporal Monitoring
+  authors: Jerome Le Ny, Meisam Mohammady
+  venue: IEEE Conference on Decision and Control

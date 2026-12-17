@@ -1,0 +1,67 @@
+---
+layout: portfolio
+permalink: /teaching/coms-4530-5530/
+title: COM S 4530/5530 Privacy and Data Security | Meisam Mohammady
+section: teaching
+description: COM S 4530/5530 Privacy Preserving Algorithms and Data Security at Iowa State. Course topics, a differential privacy example, and public resources.
+---
+
+<section class="page-hero ai" aria-labelledby="privacy-course-title">
+  <div class="wrap hero-split">
+    <div>
+      <div class="breadcrumb"><a href="/teaching/">Teaching</a></div>
+      <p class="eyebrow">COM S 4530 / 5530</p>
+      <h1 id="privacy-course-title">Privacy Preserving Algorithms and Data Security</h1>
+      <p>Study what data releases reveal and build mechanisms that protect sensitive information while preserving useful answers.</p>
+      <div class="actions">
+        <a class="button-link" href="https://canvas.iastate.edu/">Canvas</a>
+        <a class="secondary-link" href="https://catalog.iastate.edu/search/?P=COMS+4530">4530 catalog</a>
+        <a class="secondary-link" href="https://catalog.iastate.edu/search/?P=COMS+5530">5530 catalog</a>
+      </div>
+    </div>
+    <figure>
+      <div class="panel-visual ai">
+        <div class="visual-title">The design of a private data release</div>
+        <div class="flow"><span>Define adjacency</span><b aria-hidden="true">→</b><span>Bound sensitivity</span><b aria-hidden="true">→</b><span>Calibrate the mechanism</span></div>
+      </div>
+      <figcaption>The protected unit and the permitted changes between datasets determine how to calibrate a mechanism.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="privacy-course-topics">
+  <div class="wrap two-grid">
+    <div>
+      <h2 id="privacy-course-topics">Course topics</h2>
+      <ul class="course-topics">
+        <li><h3>Threat models and data security</h3><p>Define the asset, the adversary’s view, and the security goal. Compare the roles of access control, encryption, and authentication.</p></li>
+        <li><h3>Differential privacy</h3><p>Compute sensitivity for counts and other queries, analyze Laplace and exponential mechanisms, and compose releases.</p></li>
+        <li><h3>Privacy-preserving learning</h3><p>Analyze private clustering and DP-SGD. Connect clipping, noise, and repeated updates to a privacy budget and model utility.</p></li>
+        <li><h3>Computing on sensitive data</h3><p>Reason about when secure computation or homomorphic encryption can keep intermediate information confidential.</p></li>
+      </ul>
+    </div>
+    <div>
+      <div class="tool-box" aria-labelledby="dp-demo-title">
+        <h3 id="dp-demo-title">Calibrate a noisy count</h3>
+        <p>Adding or removing one record can change a count by at most one. The Laplace mechanism adds noise with scale 1/ε for this query.</p>
+        <div data-dp-demo hidden>
+          <label for="course-epsilon">Privacy parameter ε</label>
+          <input class="tool-input" id="course-epsilon" type="range" min="0.1" max="2" step="0.1" value="1">
+          <output for="course-epsilon" aria-live="polite">ε = 1.0. Expected absolute noise: 1.00 count.</output>
+        </div>
+        <p>At ε = 0.5, the expected absolute added noise is 2 counts. At ε = 1, it is 1 count.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-white" aria-labelledby="privacy-course-resources">
+  <div class="wrap two-grid">
+    <div><h2 id="privacy-course-resources">Study resources</h2><ul class="resources">
+      <li><a href="https://programming-dp.com/">Programming Differential Privacy</a> for interactive examples and implementations.</li>
+      <li><a href="https://www.nist.gov/publications/guidelines-evaluating-differential-privacy-guarantees">NIST guidelines</a> for evaluating real-world privacy guarantees.</li>
+      <li><a href="https://opacus.ai/">Opacus</a> for differential privacy in PyTorch training.</li>
+    </ul></div>
+    <div><h2>Course materials</h2><p>Term-specific materials and project guidance are in <a href="https://canvas.iastate.edu/">Canvas</a>.</p><p>Offerings taught include Spring 2023, Fall 2023, Fall 2024, Spring 2026, and Fall 2026.</p></div>
+  </div>
+</section>

@@ -1,0 +1,19 @@
+<div class="two-grid">
+  {% for item in site.data.portfolio_projects %}
+    {% if item.thread == include.thread %}
+      <article class="project-card" id="{{ item.id | escape }}">
+        <span class="status {{ item.kind | escape }}">{{ item.status | escape }}</span>
+        <h3>{{ item.title | escape }}</h3>
+        <p>{{ item.summary | escape }}</p>
+        {% if item.evidence %}<p class="evidence">{{ item.evidence | escape }}</p>{% endif %}
+        {% if item.links %}
+          <div class="project-links">
+            {% for link in item.links %}
+              <a href="{{ link.url | escape }}">{{ link.label | escape }} <span class="sr-only">for {{ item.title | escape }}</span></a>
+            {% endfor %}
+          </div>
+        {% endif %}
+      </article>
+    {% endif %}
+  {% endfor %}
+</div>

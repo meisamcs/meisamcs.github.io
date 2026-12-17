@@ -1,0 +1,68 @@
+---
+layout: portfolio
+permalink: /teaching/coms-3520/
+title: COM S 3520 Operating Systems | Meisam Mohammady
+section: teaching
+description: COM S 3520 Introduction to Operating Systems at Iowa State. Course topics, a page-table walkthrough, and study resources.
+---
+
+<section class="page-hero" aria-labelledby="os-title">
+  <div class="wrap hero-split">
+    <div>
+      <div class="breadcrumb"><a href="/teaching/">Teaching</a></div>
+      <p class="eyebrow">COM S 3520</p>
+      <h1 id="os-title">Introduction to Operating Systems</h1>
+      <p>How does an operating system turn CPU time, memory, and storage into abstractions a program can use?</p>
+      <div class="actions">
+        <a class="button-link" href="https://canvas.iastate.edu/">Canvas</a>
+        <a class="secondary-link" href="https://catalog.iastate.edu/search/?P=COMS+3520">Course catalog</a>
+      </div>
+    </div>
+    <figure>
+      <div class="panel-visual">
+        <div class="visual-title">Start a program from the shell</div>
+        <div class="flow"><span><code>fork()</code><br>Create a child</span><b aria-hidden="true">→</b><span><code>exec()</code><br>Load a program</span><b aria-hidden="true">→</b><span><code>wait()</code><br>Collect its status</span></div>
+      </div>
+      <figcaption>After <code>fork()</code>, the child calls <code>exec()</code> and the parent can call <code>wait()</code>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="os-topics-title">
+  <div class="wrap two-grid">
+    <div>
+      <h2 id="os-topics-title">Course topics</h2>
+      <ul class="course-topics">
+        <li><h3>Processes, threads, and scheduling</h3><p>Trace system calls and pipelines. Compare how scheduling policies share CPU time between interactive and compute-heavy workloads.</p></li>
+        <li><h3>Concurrency</h3><p>Use locks and condition variables, reason through interleavings, and identify the conditions that allow deadlock.</p></li>
+        <li><h3>Virtual memory</h3><p>Translate virtual addresses, reason about TLB hits and misses, and follow what happens when a page is absent.</p></li>
+        <li><h3>Storage and file systems</h3><p>Trace directory lookup, file metadata, and block allocation to understand how a file operation reaches persistent storage.</p></li>
+      </ul>
+    </div>
+    <div>
+      <div class="tool-box" aria-labelledby="page-demo-title">
+        <h3 id="page-demo-title">Try a page-table lookup</h3>
+        <p>In this example, each page is 4 KiB. Page 0 maps to frame 7, page 1 maps to frame 12, and page 2 is absent.</p>
+        <div data-address-demo hidden>
+          <div class="step-buttons" role="group" aria-label="Virtual address to translate">
+            <button type="button" data-address="300" aria-pressed="false">0x012C</button>
+            <button type="button" data-address="4396" aria-pressed="true">0x112C</button>
+            <button type="button" data-address="8492" aria-pressed="false">0x212C</button>
+          </div>
+          <output aria-live="polite">Virtual page 1, offset 0x12C. Frame 12 gives physical address 0xC12C.</output>
+        </div>
+        <noscript><p>For virtual address 0x112C, the page is 1 and the offset is 0x12C. Frame 12 gives physical address 0xC12C.</p></noscript>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-white" aria-labelledby="os-resources-title">
+  <div class="wrap two-grid">
+    <div><h2 id="os-resources-title">Study resources</h2><ul class="resources">
+      <li><a href="https://pages.cs.wisc.edu/~remzi/OSTEP/">Operating Systems: Three Easy Pieces</a> for processes, memory, concurrency, and persistence.</li>
+      <li><a href="https://pdos.csail.mit.edu/6.828/2024/xv6.html">MIT xv6</a> for a small operating system you can read alongside the concepts.</li>
+    </ul></div>
+    <div><h2>Course materials</h2><p>Syllabi, assignments, office hours, and class announcements are in <a href="https://canvas.iastate.edu/">Canvas</a>.</p><p>Offerings taught include Spring 2024, Spring 2025, Fall 2025, and Fall 2026.</p></div>
+  </div>
+</section>

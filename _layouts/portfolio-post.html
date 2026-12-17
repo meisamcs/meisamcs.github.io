@@ -1,0 +1,13 @@
+---
+layout: portfolio
+---
+<section class="page-hero" aria-labelledby="reading-title">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="/blog/">Readings</a></div>
+    <h1 id="reading-title">{{ page.title | escape }}</h1>
+    <p><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %-d, %Y' }}</time></p>
+  </div>
+</section>
+<div class="band band-white">
+  <article class="wrap prose">{{ content }}</article>
+</div>

@@ -1,0 +1,54 @@
+---
+layout: portfolio
+permalink: /publications/
+title: Publications and Patents | Meisam Mohammady
+section: publications
+description: Publications, open-source code, patents, and preprints from Meisam Mohammady’s research.
+---
+
+<section class="page-hero" aria-labelledby="publications-title">
+  <div class="wrap">
+    <h1 id="publications-title">Publications and patents</h1>
+    <p>Research papers, preprints, dissertations, and patent records.</p>
+    <div class="scholar" aria-label="Google Scholar snapshot">
+      <div><strong>386</strong><span>citations</span></div>
+      <div><strong>12</strong><span>h-index</span></div>
+      <div><strong>12</strong><span>i10-index</span></div>
+      <a class="secondary-link" href="https://scholar.google.com/citations?user=UL-3sUgAAAAJ">Google Scholar</a>
+    </div>
+    <div class="scholar-note">December 2026 snapshot</div>
+  </div>
+</section>
+
+<section class="band" aria-label="Publication archive">
+  <div class="wrap">
+    <form class="publication-controls" data-publication-search action="/publications/" role="search" hidden>
+      <label>Search <input type="search" placeholder="Title, author, venue, or year" autocomplete="off" aria-controls="publication-list"></label>
+      <label>Type <select aria-controls="publication-list">
+        <option value="all">All works</option>
+        <option value="paper">Papers</option>
+        <option value="preprint">Preprints</option>
+        <option value="patent">Granted patents</option>
+        <option value="application">Patent applications</option>
+        <option value="thesis">Theses</option>
+      </select></label>
+    </form>
+    <p class="results-count" data-publication-count aria-live="polite"></p>
+    <ul class="work-list" id="publication-list">
+      {% for item in site.data.portfolio_publications %}
+        <li data-publication-kind="{{ item.kind | escape }}">
+          <span class="year">{{ item.year }}</span>
+          <div>
+            <h3>{{ item.title | escape }}</h3>
+            {% if item.authors %}<p>{{ item.authors | escape }}</p>{% endif %}
+            <p><em>{{ item.venue | escape }}</em></p>
+            {% if item.url %}<div class="project-links">
+              <a href="{{ item.url | escape }}">{{ item.label | default: "Paper" | escape }} <span class="sr-only">for {{ item.title | escape }}</span></a>
+              {% if item.code %}<a href="{{ item.code | escape }}">Code <span class="sr-only">for {{ item.title | escape }}</span></a>{% endif %}
+            </div>{% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>

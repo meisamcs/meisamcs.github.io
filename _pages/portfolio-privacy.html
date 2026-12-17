@@ -1,0 +1,39 @@
+---
+layout: portfolio
+permalink: /research/privacy/
+title: Differential Privacy and PETs | Meisam Mohammady
+section: research
+description: Differential privacy and privacy-enhancing technologies from Meisam Mohammady’s research group, including PLRV-O, Lap2, DPI, and OpenDP integration discussions.
+---
+
+<section class="page-hero" aria-labelledby="privacy-title">
+  <div class="wrap hero-split">
+    <div>
+      <div class="breadcrumb"><a href="/research/">Research</a></div>
+      <h1 id="privacy-title">Differential privacy &amp; PETs</h1>
+      <p>Preserving the usefulness of sensitive data while making the privacy guarantee explicit. Our work spans private model training, streaming data, federated learning, and disclosure assessment.</p>
+    </div>
+    <figure>
+      <div class="panel-visual">
+        <div class="visual-title">Fine-tuning with a privacy constraint</div>
+        <div class="flow"><span>Define privacy target</span><b aria-hidden="true">→</b><span>Calibrate updates</span><b aria-hidden="true">→</b><span>Compare utility</span></div>
+      </div>
+      <figcaption>The privacy accountant follows the actual sampling, clipping, and noise used by the training code.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="privacy-projects">
+  <div class="wrap">
+    <div class="section-head"><h2 id="privacy-projects">Methods and projects</h2></div>
+    {% include portfolio-projects.html thread="privacy" %}
+  </div>
+</section>
+
+<section class="band band-white" aria-labelledby="privacy-related">
+  <div class="wrap callout">
+    <h2 id="privacy-related">Papers, patents, and code</h2>
+    <p>Find the training artifacts, patent records, and earlier work on federated learning, private streams, and data release.</p>
+    <a class="section-link" href="/publications/">Browse publications and patents</a>
+  </div>
+</section>

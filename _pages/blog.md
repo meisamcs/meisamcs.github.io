@@ -1,59 +1,39 @@
 ---
-layout: default
+layout: portfolio
 permalink: /blog/
-title: "Readings"
+title: Readings | Meisam Mohammady
+section: readings
+description: Reading notes and public resources on differential privacy, operating systems, cryptography, and model evaluation.
 ---
-<link rel="stylesheet" href="{{ '/assets/css/site-overrides.css?v=8' | relative_url }}">
 
-<style>
-/* Hide Cayman header on this page */
-footer.site-footer { display: none !important; }
-.page-header{display:none!important}
-.page-header .project-name,.page-header .project-tagline,.page-header .btn{display:none!important}
+<section class="page-hero" aria-labelledby="readings-title">
+  <div class="wrap">
+    <h1 id="readings-title">Readings</h1>
+    <p>Reading notes and resources for students and researchers in privacy, security, systems, and AI evaluation.</p>
+  </div>
+</section>
 
-/* Layout + typography */
-.main-content{max-width:860px;margin:0 auto;padding:0 1rem!important;line-height:1.65}
-.main-content,*{overflow-wrap:normal;word-break:normal;hyphens:auto}
+<section class="band" aria-labelledby="reading-notes">
+  <div class="wrap">
+    <div class="section-head"><h2 id="reading-notes">Reading notes</h2></div>
+    <ul class="timeline">
+      {% for post in site.posts %}
+        <li>
+          <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %Y' }}</time>
+          <div><a class="item-title" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></div>
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
 
-/* Sticky nav (same as your other pages — edit labels/URLs as you like) */
-.topnav{position:sticky;top:0;z-index:20;display:flex;gap:14px;align-items:center;padding:.6rem 1rem;background:#fff;border-bottom:1px solid #e5e5e5}
-.topnav a{text-decoration:none;font-weight:600;color:#1f2328}
-.topnav a:hover{text-decoration:underline}
-.topnav .active{color:#0366d6}
-
-/* Posts list */
-.posts{margin-top:.6rem}
-.post-item{margin:.6rem 0;padding:.3rem 0;border-bottom:1px solid #eee}
-.post-item:last-child{border-bottom:0}
-.post-title{font-weight:700}
-.post-meta{font-size:.9rem;color:#666}
-</style>
-
-<nav class="topnav">
-  <a href="/">Home</a>
-  <a href="/research/">Research</a>
-  <a href="/teaching/">Teaching</a>
-  <a href="/group/">Group</a>
-  <a class="active" href="/blog/">Readings</a>
-</nav>
-
-<div class="posts">
-  {% if site.posts and site.posts != empty %}
-    {% for post in site.posts %}
-      <div class="post-item">
-        <div class="post-title">
-          <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
-        </div>
-        <div class="post-meta">
-          {{ post.date | date: "%B %d, %Y" }}
-          {% if post.author %} · {{ post.author }}{% endif %}
-        </div>
-        {% if post.excerpt %}
-          <div class="post-excerpt">{{ post.excerpt | strip_html | truncate: 200 }}</div>
-        {% endif %}
-      </div>
-    {% endfor %}
-  {% else %}
-    <p>No posts yet. Add Markdown files under <code>_posts/</code> in the format <code>YYYY-MM-DD-title.md</code>.</p>
-  {% endif %}
-</div>
+<section class="band band-white" aria-labelledby="reading-resources">
+  <div class="wrap">
+    <div class="section-head"><h2 id="reading-resources">Reference material</h2></div>
+    <div class="three-grid">
+      <article class="resource-card"><p class="eyebrow">Privacy</p><h3>Evaluating DP guarantees</h3><p>NIST guidance on privacy units, software implementations, and the scope of real-world claims.</p><a class="section-link" href="https://www.nist.gov/publications/guidelines-evaluating-differential-privacy-guarantees">NIST guidelines</a></article>
+      <article class="resource-card"><p class="eyebrow">AI evaluation</p><h3>Evaluating agent outcomes</h3><p>Examples of grading what changed in an environment across multiple attempts at a task.</p><a class="section-link" href="https://www.anthropic.com/research/demystifying-evals-for-ai-agents">Agent evaluation guide</a></article>
+      <article class="resource-card"><p class="eyebrow">Systems</p><h3>Operating Systems: Three Easy Pieces</h3><p>Reference chapters and examples on virtualization, concurrency, and persistence.</p><a class="section-link" href="https://pages.cs.wisc.edu/~remzi/OSTEP/">Open textbook</a></article>
+    </div>
+  </div>
+</section>

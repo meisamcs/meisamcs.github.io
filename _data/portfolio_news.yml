@@ -1,0 +1,51 @@
+# Newest first. Use the event date and link to a public paper or a research thread.
+- date: '2026-12-16'
+  label: Dec 2026
+  title: Private fine-tuning on Nova
+  summary: Audited captured training and accounting code and continued matched-budget ViT experiments with finite PLRV-O and Gaussian baselines.
+  url: /research/privacy/#nova-fine-tuning
+- date: '2026-12-14'
+  label: Dec 2026
+  title: Recovery with saved computational progress
+  summary: Refined the RACE prototype and the assumptions behind checkpoint-assisted recovery.
+  url: /research/cryptography/#race
+- date: '2026-11-29'
+  label: Nov 2026
+  title: Decision audits with imperfect reference labels
+  summary: Evaluated which referee decisions to prioritize when reviewer time is limited.
+  url: /research/evaluation/#decision-audit
+- date: '2026-08'
+  label: Aug 2026
+  title: LLM moderation robustness at USENIX Security
+  summary: Compared human recognition with model decisions across 13 moderation systems.
+  url: https://www.usenix.org/conference/usenixsecurity26/presentation/yang-qin
+- date: '2026-07'
+  label: Jul 2026
+  title: Lap2 at IEEE CSF
+  summary: Enabled L2 clipping in Laplace DP-SGD and evaluated private fine-tuning on vision and language tasks.
+  url: https://arxiv.org/abs/2602.23516
+- date: '2026-04'
+  label: Apr 2026
+  title: A deficiency identity for Riemann zeta values
+  summary: Released a preprint on a representation and approximation framework for odd zeta values.
+  url: https://arxiv.org/abs/2604.16530
+- date: '2026-02-26'
+  label: Feb 2026
+  title: Patent application on data linkage protection published
+  summary: The application describes utility-aware perturbation to protect datasets against linking.
+  url: https://patents.google.com/patent/US20260057093A1/en
+- date: '2025-10'
+  label: Oct 2025
+  title: NSF collaboration on private transportation data
+  summary: Iowa State joined UConn, the University of Washington, and Illinois Tech in a four-university PDaSP project.
+  url: https://pdasp-t.github.io/
+- date: '2025-10'
+  label: Oct 2025
+  title: FedSIG at RAID
+  summary: Published a method for generating synthetic interactions for privacy-preserving federated recommendation.
+  url: /research/privacy/#fedsig
+- date: '2025-10'
+  label: Oct 2025
+  title: PLRV-O at ACM CCS
+  summary: Published and released an implementation for calibrating DP-SGD noise to individual learning tasks.
+  url: https://github.com/datasec-lab/plrvo

@@ -1,0 +1,166 @@
+# Each entry is rendered on the matching research thread. Keep status and results scoped to the evidence.
+- id: plrvo
+  thread: privacy
+  status: ACM CCS 2025
+  title: PLRV-O
+  summary: Task-specific noise calibration for differentially private training and fine-tuning. The open implementation includes parameter search, vision and language benchmarks, and comparison baselines.
+  evidence: "In the paper’s matched-budget CIFAR-10 experiment, ViT reached 92.90% accuracy with PLRV-O versus 83.93% with Gaussian DP-SGD at ε = 0.46."
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2509.06264
+    - label: Code
+      url: https://github.com/datasec-lab/plrvo
+- id: lap2
+  thread: privacy
+  status: IEEE CSF 2026
+  title: Lap2
+  summary: A high-dimensional privacy accountant that enables L2 gradient clipping for Laplace DP-SGD. Evaluated for language and vision model fine-tuning.
+  evidence: "On SST-2 with RoBERTa-base, fine-tuning reached 87.88% versus 87.16% for the Gaussian baseline at ε ≈ 0.54."
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2602.23516
+- id: nova-fine-tuning
+  thread: privacy
+  status: Experiments in progress
+  kind: active
+  title: Parameter-efficient private fine-tuning
+  summary: Multi-stage Python and PyTorch experiments on Iowa State’s Nova cluster compare clipping, optimizer settings, and mechanisms for pretrained ViT-Tiny. The CIFAR-10 setup updates 11,530 parameters.
+  evidence: An MNIST replay artifact validates 192 archived configurations. Recent CIFAR work audits the accounting and separates validation sweeps from held-out runs.
+- id: calibration
+  thread: privacy
+  status: Survey in progress
+  kind: active
+  title: Calibrating DP-SGD
+  summary: Organizing evidence on which changes come from a tighter accountant, a better training recipe, or a different noise law. The survey tracks privacy scope, tuning cost, and matched compute.
+- id: causal-noise
+  thread: privacy
+  status: Research manuscript
+  kind: active
+  title: Causal noise shaping
+  summary: With Reza Arablouei, studying how temporal noise correlation interacts with cyclic sampling in private SGD. Paired experiments measure both cumulative error and held-out utility.
+- id: opendp
+  thread: privacy
+  status: Integration discussions
+  kind: active
+  title: OpenDP and Opacus
+  summary: Discussed with Harvard’s OpenDP team how our DP-SGD noise mechanisms could fit into the OpenDP–Opacus integration. The goal is to make the methods easier to evaluate and reuse in PyTorch.
+  links:
+    - label: OpenDP
+      url: https://opendp.org/
+- id: dpi
+  thread: privacy
+  status: IEEE S&P 2024
+  title: DPI for unbounded data streams
+  summary: Bounds individual privacy loss across a stream of releases while preserving the usefulness of aggregate statistics over time.
+  links:
+    - label: Paper
+      url: https://doi.org/10.1109/SP54263.2024.00124
+- id: fedsig
+  thread: privacy
+  status: RAID 2025
+  title: FedSIG
+  summary: Generates synthetic interactions for privacy-preserving federated recommendation, where training data are distributed across users.
+  links:
+    - label: Proceedings
+      url: https://dblp.uni-trier.de/db/conf/raid/raid2025.html
+- id: ud-ldp
+  thread: privacy
+  status: FGCS 2025
+  title: User-driven local differential privacy
+  summary: Designs local randomization for data collection where people have different privacy preferences and the aggregate analysis still needs to be useful.
+  links:
+    - label: Publication archive
+      url: /publications/
+- id: r2dp
+  thread: privacy
+  status: ACM CCS 2020
+  title: R²DP
+  summary: Optimizes privacy mechanisms for utility objectives by giving the randomness used in data releases another degree of freedom.
+  links:
+    - label: Paper
+      url: https://doi.org/10.1145/3372297.3417259
+- id: dpod
+  thread: privacy
+  status: U.S. patent 12,399,985
+  title: Private outsourcing of anomaly detection
+  summary: Designs a privacy-preserving way to share data for outsourced anomaly detection. The research prototype studies how sensitivity calibration affects detection utility.
+  links:
+    - label: Research preprint
+      url: https://arxiv.org/abs/2206.13046
+    - label: Patent
+      url: https://patents.google.com/patent/US12399985B2/en
+- id: personal-information-factor
+  thread: privacy
+  status: Applied research
+  title: Personal Information Factor
+  summary: Contributed to the CSIRO team’s data disclosure assessment tool. The New South Wales Government used it on COVID-19 datasets before release.
+  links:
+    - label: CSIRO account
+      url: https://www.csiro.au/en/news/all/news/2022/july/cyber-security-crc-and-csiro-projects-named-winners-at-nsw-iawards
+- id: transportation
+  thread: privacy
+  status: NSF project
+  title: Privacy-preserving transportation data sharing
+  summary: Iowa State leads its part of a four-university effort to design privacy protections for naturalistic driving data and evaluate their utility for transportation research.
+  links:
+    - label: Project
+      url: https://pdasp-t.github.io/
+- id: moderation
+  thread: evaluation
+  status: USENIX Security 2026
+  title: LLM moderation robustness
+  summary: Compared human recognition with decisions from 13 moderation systems to understand where model judgments diverge from what people recognize.
+  links:
+    - label: Paper
+      url: https://www.usenix.org/conference/usenixsecurity26/presentation/yang-qin
+- id: decision-audit
+  thread: evaluation
+  status: Research manuscript
+  kind: active
+  title: Scandalous decision audits
+  summary: Studies review prioritization when reference judgments are uncertain. Football officiating supplies a test case with repeated human judgments and a fixed review budget.
+  evidence: On 5,272 referee ratings, the top-ranked 10% contained 24.76% of disagreements with the reference verdicts.
+- id: traps
+  thread: evaluation
+  status: Research design
+  kind: idea
+  title: TRAPS safeguard auditing
+  summary: Explores whether AI safeguards behave differently under recognizable audits and ordinary use. The research design aims to support repeated evaluations while protecting sensitive test material.
+- id: conversation-recovery
+  thread: evaluation
+  status: Design proposal
+  kind: idea
+  title: Recovering interrupted AI workflows
+  summary: Follow-up requests depend on the exact response the user saw. The design preserves that relationship across an interruption and calls for revalidation when earlier output has to be replaced.
+- id: race
+  thread: cryptography
+  status: Research prototype
+  kind: active
+  title: RACE checkpoint-assisted recovery
+  summary: Studies two paths to file recovery. One reuses saved progress. The other recreates it when the checkpoint is unavailable. The prototype examines how recovery cost, trust in the checkpoint, and access assumptions interact.
+- id: channel-keys
+  thread: cryptography
+  status: Design study
+  kind: idea
+  title: Authenticated wireless key agreement
+  summary: Explores whether reciprocal radio measurements can contribute fresh secrecy when peers already have an authentication channel. The study focuses on which observations a third party can obtain.
+- id: prime-search
+  thread: cryptography
+  status: Research prototype
+  kind: active
+  title: Prime searches with verifiable certificates
+  summary: Experiments with candidate-screening pipelines and independently replayable prime certificates for large integers. The search and the certificate verifier have separate roles.
+- id: decoder-audits
+  thread: cryptography
+  status: Research in progress
+  kind: active
+  title: Auditing syndrome-decoding experiments
+  summary: Examines how nested grouping and finite-rank effects change experimental results in code-based cryptography. Focuses on comparison baselines, observed collision behavior, and reproducible measurements.
+- id: zeta
+  thread: cryptography
+  status: arXiv preprint
+  title: Approximation of Riemann zeta values
+  summary: Develops a deficiency-based representation for odd zeta values and studies its numerical convergence rates.
+  links:
+    - label: Preprint
+      url: https://arxiv.org/abs/2604.16530

@@ -1,0 +1,32 @@
+---
+layout: portfolio
+permalink: /research/cryptography/
+title: Cryptography and Computation | Meisam Mohammady
+section: research
+description: Research on checkpoint-assisted recovery, authenticated wireless key agreement, prime certificates, and verifiable computation.
+---
+
+<section class="page-hero crypto" aria-labelledby="crypto-title">
+  <div class="wrap hero-split">
+    <div>
+      <div class="breadcrumb"><a href="/research/">Research</a></div>
+      <h1 id="crypto-title">Cryptography &amp; computation</h1>
+      <p>How can computation be resumed, reproduced, or certified when resources and trust are limited? These projects study the assumptions and costs that make each route viable.</p>
+    </div>
+    <figure>
+      <div class="panel-visual crypto" role="img" aria-label="A conceptual comparison of full replay and continuation from a trusted saved checkpoint.">
+        <div class="visual-title">Two recovery paths</div>
+        <div class="diagram-row" aria-hidden="true"><span>Full replay</span><span class="diagram-path"><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+        <div class="diagram-row" aria-hidden="true"><span>From checkpoint</span><span class="diagram-path short"><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+      </div>
+      <figcaption>RACE explores how access to a saved intermediate result changes the remaining work. The paths are schematic.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="crypto-projects">
+  <div class="wrap">
+    <div class="section-head"><h2 id="crypto-projects">Projects and ideas</h2></div>
+    {% include portfolio-projects.html thread="cryptography" %}
+  </div>
+</section>

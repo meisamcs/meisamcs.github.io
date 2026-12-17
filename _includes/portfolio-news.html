@@ -1,0 +1,11 @@
+<ul class="timeline">
+  {% for item in site.data.portfolio_news limit:include.limit %}
+    <li>
+      <time datetime="{{ item.date | escape }}">{{ item.label | escape }}</time>
+      <div>
+        <a class="item-title" href="{{ item.url | escape }}">{{ item.title | escape }}</a>
+        <p>{{ item.summary | escape }}</p>
+      </div>
+    </li>
+  {% endfor %}
+</ul>
