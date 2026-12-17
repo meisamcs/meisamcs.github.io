@@ -16,10 +16,10 @@ description: Meisam Mohammady, Assistant Professor of Computer Science at Iowa S
       <img src="/assets/images/meisam-mohammady.webp" alt="Meisam Mohammady" width="1086" height="1448" fetchpriority="high">
     </figure>
     <div class="hero-bio">
-      <p class="hero-summary">I develop methods for private machine learning and study how AI systems behave.</p>
+      <p class="hero-summary">I develop methods for private machine learning and study when AI decisions need human review.</p>
       <p class="hero-previous">Previously a Research Scientist at CSIRO Data61.</p>
       <div class="actions">
-        <a class="secondary-link" href="/research/">Explore research</a>
+        <a class="secondary-link" href="#about-my-work">About my work</a>
         <a class="secondary-link" href="/publications/">Publications and patents</a>
       </div>
       <nav class="hero-venues" aria-label="Selected papers">
@@ -66,6 +66,19 @@ description: Meisam Mohammady, Assistant Professor of Computer Science at Iowa S
         <p>Differential privacy, cryptography, and private machine learning.</p>
       </li>
     </ul>
+  </div>
+</section>
+
+<section class="home-band" aria-labelledby="about-my-work">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="about-my-work">About my work</h2>
+    </div>
+    <div class="prose">
+      <p>I develop methods that help researchers learn from sensitive data while limiting what a model can reveal about any one record. In PLRV-O, my collaborators and I studied how to calibrate the noise added during training so models can retain more accuracy under a fixed privacy budget. I also work with a team across four universities to make driving data useful for transportation research while protecting details about individual trips.</p>
+      <p>I study how to use limited human review time well. In a project on football officiating, we tested whether ranking decisions could help reviewers find more disagreements with reference judgments. That same question matters when people oversee AI decisions. I’m also interested in how to check computational results and how to recover files from saved checkpoints.</p>
+      <p>Students can start by proving a privacy guarantee, reproducing a model-training result in PyTorch, or building and testing a prototype. If a project interests you, tell me what question you’d like to explore and what you’d like to learn.</p>
+    </div>
   </div>
 </section>
 
