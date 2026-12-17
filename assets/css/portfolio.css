@@ -21,15 +21,17 @@
 
 :root {
   color-scheme: light;
-  --page: #fcfaf7;
-  --surface: #fffdf9;
-  --paper-shade: #f6efe7;
-  --ink: #2a221d;
-  --quiet: #60534b;
-  --accent: #843f2b;
-  --accent-hover: #5d2d1f;
-  --line: #e4d9cf;
-  --control-border: #958273;
+  --page: #f7f9fc;
+  --surface: #ffffff;
+  --paper-shade: #eaf0f7;
+  --ink: #212833;
+  --quiet: #475565;
+  --accent: #264a73;
+  --accent-hover: #183653;
+  --line: #d7e0ea;
+  --control-border: #72839a;
+  --chart-track: #d6e1ee;
+  --chart-secondary: #60748b;
   --body: "Site Avenir Bold", Avenir, "Avenir Next", Arial, sans-serif;
   --display: var(--body);
   --max: 69rem;
@@ -202,13 +204,13 @@ body[data-section="home"] .site-nav { min-height: 2.9rem; }
 .flow > b { display: grid; place-items: center; color: var(--accent); font-weight: 400; }
 .bar-row { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr) 3.5rem; gap: .5rem; align-items: center; font-size: .875rem; font-weight: 700; line-height: 1.2; }
 .bar-row > span:last-child { text-align: right; font-variant-numeric: tabular-nums; }
-.bar-track { display: block; height: .48rem; background: #e7dacf; }
+.bar-track { display: block; height: .48rem; background: var(--chart-track); }
 .bar-track > span { display: block; width: var(--bar); height: 100%; background: var(--accent); }
-.bar-row.baseline .bar-track > span { background: #78675e; }
+.bar-row.baseline .bar-track > span { background: var(--chart-secondary); }
 .diagram-row { display: grid; grid-template-columns: 7.4rem minmax(0, 1fr); gap: .5rem; align-items: center; font-size: .875rem; line-height: 1.25; }
 .diagram-row > span:first-child { font-weight: 700; }
 .diagram-path { display: grid; grid-template-columns: repeat(6, 1fr); gap: .22rem; }
-.diagram-path i { height: .57rem; background: #a26d54; }
+.diagram-path i { height: .57rem; background: var(--chart-secondary); }
 .diagram-path.short i:nth-child(-n+4) { background: transparent; border: 1px solid var(--control-border); }
 .diagram-path.short i:nth-last-child(-n+2) { background: var(--accent); }
 
@@ -254,7 +256,7 @@ body[data-section="home"] .site-nav { min-height: 2.9rem; }
   color: var(--ink);
   font-size: 1rem;
 }
-.publication-controls select { appearance: none; padding-right: 2rem; background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10' viewBox='0 0 14 10'%3E%3Cpath d='m1 2 6 6 6-6' fill='none' stroke='%23843f2b' stroke-width='2'/%3E%3C/svg%3E") no-repeat right .6rem center; }
+.publication-controls select { appearance: none; padding-right: 2rem; background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10' viewBox='0 0 14 10'%3E%3Cpath d='m1 2 6 6 6-6' fill='none' stroke='%23264a73' stroke-width='2'/%3E%3C/svg%3E") no-repeat right .6rem center; }
 .results-count { min-height: 1.5rem; color: var(--quiet); font-size: .875rem; }
 
 .course-card > .eyebrow { margin-bottom: .48rem; }
