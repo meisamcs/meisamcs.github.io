@@ -16,7 +16,7 @@ description: Meisam Mohammady, Assistant Professor of Computer Science at Iowa S
       <img src="/assets/images/meisam-mohammady.webp" alt="Meisam Mohammady" width="1086" height="1448" fetchpriority="high">
     </figure>
     <div class="hero-bio">
-      <p class="hero-summary">I develop methods for private machine learning and study when AI decisions need human review.</p>
+      <p class="hero-summary">I study how to protect sensitive data, evaluate AI systems, and verify computational results.</p>
       <p class="hero-previous">Previously a Research Scientist at CSIRO Data61.</p>
       <div class="actions">
         <a class="secondary-link" href="#about-my-work">About my work</a>
@@ -75,9 +75,10 @@ description: Meisam Mohammady, Assistant Professor of Computer Science at Iowa S
       <h2 id="about-my-work">About my work</h2>
     </div>
     <div class="prose">
-      <p>I develop methods that help researchers learn from sensitive data while limiting what a model can reveal about any one record. In PLRV-O, my collaborators and I studied how to calibrate the noise added during training so models can retain more accuracy under a fixed privacy budget. I also work with a team across four universities to make driving data useful for transportation research while protecting details about individual trips.</p>
-      <p>I study how to use limited human review time well. In a project on football officiating, we tested whether ranking decisions could help reviewers find more disagreements with reference judgments. That same question matters when people oversee AI decisions. I’m also interested in how to check computational results and how to recover files from saved checkpoints.</p>
-      <p>Students can start by proving a privacy guarantee, reproducing a model-training result in PyTorch, or building and testing a prototype. If a project interests you, tell me what question you’d like to explore and what you’d like to learn.</p>
+      <p>My privacy research spans machine learning, statistics released over time, and data sharing. I design mathematical guarantees that limit what a release can reveal about individuals, then measure how much useful information it preserves. At CSIRO, I helped build a tool for assessing disclosure risk before data are released. At Iowa State, I work with a multi-university team on ways to study driving patterns while protecting details of individual trips.</p>
+      <p>My AI research looks at where safeguards fall short and which decisions deserve human review. In one study, we compared what people recognized with decisions from 13 moderation systems. I also study how to prioritize cases when reviewers have time to check only a fraction of them and how to evaluate safeguards under conditions that reflect ordinary use.</p>
+      <p>In cryptography and computation, I study how to verify a result independently and how to recover work after an interruption. Projects include certificates that let others check whether a large number is prime, audits of experiments in code-based cryptography, and file recovery using saved checkpoints.</p>
+      <p>Students can approach these questions through proofs, experiments, or prototypes. A project might involve proving a privacy guarantee for streaming data, measuring how a safeguard performs, or testing a method for recovering files.</p>
     </div>
   </div>
 </section>
