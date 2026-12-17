@@ -28,6 +28,13 @@ description: Meisam Mohammady, Assistant Professor of Computer Science at Iowa S
         <a href="https://arxiv.org/abs/2509.06264">ACM CCS 2025</a>
       </nav>
     </div>
+    <section class="home-news" id="recent-news" aria-labelledby="home-updates">
+      <div class="section-head">
+        <h2 id="home-updates">Research updates</h2>
+        <a class="section-link" href="/research/#updates">All updates</a>
+      </div>
+      {% include portfolio-news.html limit=5 compact=true %}
+    </section>
   </div>
 </section>
 
@@ -41,35 +48,26 @@ description: Meisam Mohammady, Assistant Professor of Computer Science at Iowa S
   </div>
 </section>
 
-<div class="home-band home-details">
-  <div class="wrap home-detail-grid">
-    <section class="home-news" id="recent-news" aria-labelledby="home-updates">
-      <div class="section-head">
-        <h2 id="home-updates">Recent updates</h2>
-        <a class="section-link" href="/research/#updates">All updates</a>
-      </div>
-      {% include portfolio-news.html limit=5 compact=true %}
-    </section>
-    <section aria-labelledby="home-teaching">
-      <div class="section-head">
-        <h2 id="home-teaching">Teaching</h2>
-        <a class="section-link" href="/teaching/">All courses</a>
-      </div>
-      <ul class="home-courses">
-        <li>
-          <p class="home-course-code">COM S 3520</p>
-          <h3><a href="/teaching/coms-3520/">Operating Systems</a></h3>
-          <p>Processes, scheduling, virtual memory, and file systems.</p>
-        </li>
-        <li>
-          <p class="home-course-code">COM S 4530 / 5530</p>
-          <h3><a href="/teaching/coms-4530-5530/">Privacy Preserving Algorithms and Data Security</a></h3>
-          <p>Differential privacy, cryptography, and private machine learning.</p>
-        </li>
-      </ul>
-    </section>
+<section class="home-band home-details" aria-labelledby="home-teaching">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="home-teaching">Teaching</h2>
+      <a class="section-link" href="/teaching/">All courses</a>
+    </div>
+    <ul class="home-courses">
+      <li>
+        <p class="home-course-code">COM S 3520</p>
+        <h3><a href="/teaching/coms-3520/">Operating Systems</a></h3>
+        <p>Processes, scheduling, virtual memory, and file systems.</p>
+      </li>
+      <li>
+        <p class="home-course-code">COM S 4530 / 5530</p>
+        <h3><a href="/teaching/coms-4530-5530/">Privacy Preserving Algorithms and Data Security</a></h3>
+        <p>Differential privacy, cryptography, and private machine learning.</p>
+      </li>
+    </ul>
   </div>
-</div>
+</section>
 
 <section class="home-band home-contact" aria-labelledby="home-contact">
   <div class="wrap home-contact-grid">
