@@ -5,14 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | escape }}</title>
   <meta name="description" content="{{ page.description | default: site.description | escape }}">
-  <meta name="theme-color" content="#153832">
+  <meta name="theme-color" content="#fcfaf7">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <meta property="og:title" content="{{ page.title | escape }}">
   <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
-  <meta property="og:image" content="{{ '/meisam.png' | absolute_url }}">
-  <link rel="stylesheet" href="/assets/css/portfolio.css?v=20261216">
+  <meta property="og:image" content="{{ '/assets/images/meisam-mohammady.webp' | absolute_url }}">
+  <meta property="og:image:width" content="1086">
+  <meta property="og:image:height" content="1448">
+  <meta property="og:image:alt" content="Meisam Mohammady">
+  <link rel="stylesheet" href="/assets/css/portfolio.css?v=20261216-portrait">
   <script src="/assets/js/portfolio.js?v=20261216" defer></script>
 </head>
 <body data-section="{{ page.section | default: 'home' | escape }}">

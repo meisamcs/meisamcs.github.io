@@ -9,23 +9,21 @@ description: Meisam Mohammady, Assistant Professor of Computer Science at Iowa S
 <section class="home-hero" aria-labelledby="home-title">
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">Computer Science at Iowa State University</p>
       <h1 id="home-title">Meisam Mohammady</h1>
+      <p class="hero-role">Assistant Professor of Computer Science, Iowa State University</p>
       <p class="hero-summary">I build methods for learning from sensitive data and tools for evaluating how AI systems behave when people rely on them.</p>
+      <p class="hero-previous">Previously a Research Scientist at CSIRO Data61.</p>
       <div class="actions">
-        <a class="button-link" href="/research/">Explore research</a>
+        <a class="secondary-link" href="/research/">Explore research</a>
         <a class="secondary-link" href="/publications/">Publications and patents</a>
       </div>
-      <div class="hero-venues" aria-label="Selected papers">
+      <nav class="hero-venues" aria-label="Selected papers">
         <a href="https://www.usenix.org/conference/usenixsecurity26/presentation/yang-qin">USENIX Security 2026</a>
         <a href="https://arxiv.org/abs/2602.23516">IEEE CSF 2026</a>
         <a href="https://arxiv.org/abs/2509.06264">ACM CCS 2025</a>
-      </div>
+      </nav>
     </div>
-    <figure class="hero-side">
-      <img src="/meisam.png" alt="Meisam Mohammady" width="676" height="722" fetchpriority="high">
-      <figcaption>Assistant Professor, Iowa State University<br>Previously Research Scientist, CSIRO Data61</figcaption>
-    </figure>
+    <img class="hero-portrait" src="/assets/images/meisam-mohammady.webp" alt="Meisam Mohammady" width="1086" height="1448" fetchpriority="high">
   </div>
 </section>
 
