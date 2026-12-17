@@ -283,6 +283,10 @@ body[data-section="home"] .site-nav { min-height: 2.9rem; }
 .resource-card h3 { margin-bottom: .5rem; }
 .resource-card .eyebrow { margin-bottom: .45rem; }
 .prose { width: min(100%, 49rem); }
+.home-bio .prose {
+  font-family: Avenir, "Avenir Next", Arial, sans-serif;
+  font-weight: 400;
+}
 .prose > ul, .prose > ol { padding-inline-start: 1.4rem; }
 .prose > h2, .prose > h3 { margin: 1.8rem 0 .5rem; }
 .prose li + li { margin-top: .35rem; }

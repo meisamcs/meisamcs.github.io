@@ -69,16 +69,17 @@ description: Meisam Mohammady, Assistant Professor of Computer Science at Iowa S
   </div>
 </section>
 
-<section class="home-band" aria-labelledby="about-my-work">
+<section class="home-band home-bio" aria-labelledby="about-my-work">
   <div class="wrap">
     <div class="section-head">
       <h2 id="about-my-work">About my work</h2>
     </div>
     <div class="prose">
-      <p>My privacy research spans machine learning, statistics released over time, and data sharing. I design mathematical guarantees that limit what a release can reveal about individuals, then measure how much useful information it preserves. At CSIRO, I helped build a tool for assessing disclosure risk before data are released. At Iowa State, I work with a multi-university team on ways to study driving patterns while protecting details of individual trips.</p>
-      <p>My AI research looks at where safeguards fall short and which decisions deserve human review. In one study, we compared what people recognized with decisions from 13 moderation systems. I also study how to prioritize cases when reviewers have time to check only a fraction of them and how to evaluate safeguards under conditions that reflect ordinary use.</p>
-      <p>In cryptography and computation, I study how to verify a result independently and how to recover work after an interruption. Projects include certificates that let others check whether a large number is prime, audits of experiments in code-based cryptography, and file recovery using saved checkpoints.</p>
-      <p>Students can approach these questions through proofs, experiments, or prototypes. A project might involve proving a privacy guarantee for streaming data, measuring how a safeguard performs, or testing a method for recovering files.</p>
+      <p>My early work developed <a href="https://www.professeurs.polymtl.ca/jerome.le-ny/docs/journals/2017_TAC_MIMOprivacy.pdf">differentially private multiple-input, multiple-output (MIMO) filters</a> for event streams, with building occupancy estimation as an application. At Concordia University, I worked on <a href="https://doi.org/10.1145/3243734.3243809">network-trace anonymization</a> to preserve both privacy and the utility needed for accurate network analysis.</p>
+      <p>My privacy research spans continual data releases (DPI), utility-aware mechanism design (R²DP), and private learning (PLRV-O and Lap2). It also includes federated recommendation, disclosure-risk assessment at CSIRO, and privacy-preserving transportation data sharing. A current application is <a href="/research/privacy/#nova-fine-tuning">fine-tuning AI on sensitive data</a> with a measurable privacy budget.</p>
+      <p>I compare AI decisions with human judgments and study which cases need review when people have limited time. This work informs <a href="/research/evaluation/#traps">audits of LLM safety enforcement</a> that ask how safeguards behave in ordinary use.</p>
+      <p>My work in cryptography and computation includes independently checkable prime certificates and reproducible experiments in code-based cryptography. One practical application is <a href="/research/cryptography/#race">recovering protected files from saved checkpoints</a>.</p>
+      <p>Students can work on these problems through mathematical proofs, reproducible experiments, or systems prototypes.</p>
     </div>
   </div>
 </section>
